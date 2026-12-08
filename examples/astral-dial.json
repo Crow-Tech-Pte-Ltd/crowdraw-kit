@@ -1,0 +1,3814 @@
+{
+  "canvas": {
+    "name": "Astral Dial",
+    "width": 960,
+    "height": 960,
+    "dpi": 264,
+    "background": "#111c33"
+  },
+  "layers": [
+    {
+      "kind": "raster",
+      "name": "Indigo enamel ground",
+      "gradient": {
+        "type": "radial",
+        "center": [480, 480],
+        "radius": 630,
+        "stops": [
+          [0, "#466772"],
+          [0.56, "#20354e"],
+          [1, "#171a2e"]
+        ]
+      }
+    },
+    {
+      "kind": "vector",
+      "name": "Concentric brass rings",
+      "objects": [
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [884, 884],
+          "style": {
+            "stroke": "#721f36",
+            "strokeWidth": 1.5
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [860, 860],
+          "style": {
+            "stroke": "#94494b",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [818, 818],
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 3
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [798, 798],
+          "style": {
+            "stroke": "#f5d197",
+            "strokeWidth": 1.2
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [734, 734],
+          "style": {
+            "stroke": "#875341",
+            "strokeWidth": 1.4
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [718, 718],
+          "style": {
+            "stroke": "#708e8f",
+            "strokeWidth": 2.2
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [664, 664],
+          "style": {
+            "stroke": "#875341",
+            "strokeWidth": 1.2
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [600, 600],
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 1.5
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [574, 574],
+          "style": {
+            "stroke": "#408489",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [492, 492],
+          "style": {
+            "stroke": "#875341",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [400, 400],
+          "style": {
+            "stroke": "#f5d197",
+            "strokeWidth": 1.3
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [336, 336],
+          "style": {
+            "stroke": "#72a9a8",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [270, 270],
+          "style": {
+            "stroke": "#875341",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [208, 208],
+          "style": {
+            "stroke": "#f5d197",
+            "strokeWidth": 1.2
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [156, 156],
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 1.3
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [480, 480],
+          "size": [132, 132],
+          "style": {
+            "stroke": "#875341",
+            "strokeWidth": 2.3
+          }
+        }
+      ]
+    },
+    {
+      "kind": "vector",
+      "name": "Engraved graduations",
+      "objects": [
+        {
+          "kind": "path",
+          "d": "M854.000,480.000 L875.000,480.000",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M865.793,492.630 L874.789,492.924",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M865.174,505.246 L874.154,505.834",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M864.141,517.835 L873.098,518.717",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M856.749,529.600 L871.621,531.558",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M860.844,542.878 L869.724,544.344",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M858.583,555.305 L867.410,557.061",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M855.917,567.651 L864.681,569.695",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M841.256,576.798 L861.541,582.234",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M849.379,592.050 L857.991,594.662",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M845.515,604.076 L854.037,606.969",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M841.260,615.969 L849.683,619.139",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M831.074,625.420 L844.932,631.160",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M831.593,639.305 L839.791,643.019",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M826.193,650.723 L834.265,654.704",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M820.422,661.959 L828.359,666.202",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M803.894,667.000 L822.080,677.500",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M807.792,683.834 L815.435,688.587",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M800.947,694.450 L808.430,699.450",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M793.759,704.836 L801.074,710.079",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M781.474,711.329 L793.375,720.461",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M778.382,724.876 L785.339,730.585",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M770.210,734.507 L776.977,740.442",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M761.728,743.867 L768.296,750.019",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M744.458,744.458 L759.307,759.307",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M743.867,761.728 L750.019,768.296",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M734.507,770.210 L740.442,776.977",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M724.876,778.382 L730.585,785.339",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M711.329,781.474 L720.461,793.375",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M704.836,793.759 L710.079,801.074",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M694.450,800.947 L699.450,808.430",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M683.834,807.792 L688.587,815.435",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M667.000,803.894 L677.500,822.080",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M661.959,820.422 L666.202,828.359",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M650.723,826.193 L654.704,834.265",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M639.305,831.593 L643.019,839.791",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M625.420,831.074 L631.160,844.932",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M615.969,841.260 L619.139,849.683",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M604.076,845.515 L606.969,854.037",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M592.050,849.379 L594.662,857.991",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M576.798,841.256 L582.234,861.541",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M567.651,855.917 L569.695,864.681",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M555.305,858.583 L557.061,867.410",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M542.878,860.844 L544.344,869.724",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M529.600,856.749 L531.558,871.621",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M517.835,864.141 L518.717,873.098",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M505.246,865.174 L505.834,874.154",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M492.630,865.793 L492.924,874.789",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M480.000,854.000 L480.000,875.000",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M467.370,865.793 L467.076,874.789",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M454.754,865.174 L454.166,874.154",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M442.165,864.141 L441.283,873.098",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M430.400,856.749 L428.442,871.621",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M417.122,860.844 L415.656,869.724",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M404.695,858.583 L402.939,867.410",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M392.349,855.917 L390.305,864.681",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M383.202,841.256 L377.766,861.541",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M367.950,849.379 L365.338,857.991",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M355.924,845.515 L353.031,854.037",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M344.031,841.260 L340.861,849.683",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M334.580,831.074 L328.840,844.932",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M320.695,831.593 L316.981,839.791",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M309.277,826.193 L305.296,834.265",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M298.041,820.422 L293.798,828.359",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M293.000,803.894 L282.500,822.080",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M276.166,807.792 L271.413,815.435",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M265.550,800.947 L260.550,808.430",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M255.164,793.759 L249.921,801.074",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M248.671,781.474 L239.539,793.375",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M235.124,778.382 L229.415,785.339",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M225.493,770.210 L219.558,776.977",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M216.133,761.728 L209.981,768.296",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M215.542,744.458 L200.693,759.307",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M198.272,743.867 L191.704,750.019",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M189.790,734.507 L183.023,740.442",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M181.618,724.876 L174.661,730.585",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M178.526,711.329 L166.625,720.461",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M166.241,704.836 L158.926,710.079",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M159.053,694.450 L151.570,699.450",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M152.208,683.834 L144.565,688.587",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M156.106,667.000 L137.920,677.500",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M139.578,661.959 L131.641,666.202",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M133.807,650.723 L125.735,654.704",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M128.407,639.305 L120.209,643.019",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M128.926,625.420 L115.068,631.160",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M118.740,615.969 L110.317,619.139",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M114.485,604.076 L105.963,606.969",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M110.621,592.050 L102.009,594.662",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M118.744,576.798 L98.459,582.234",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M104.083,567.651 L95.319,569.695",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M101.417,555.305 L92.590,557.061",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M99.156,542.878 L90.276,544.344",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M103.251,529.600 L88.379,531.558",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M95.859,517.835 L86.902,518.717",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M94.826,505.246 L85.846,505.834",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M94.207,492.630 L85.211,492.924",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M106.000,480.000 L85.000,480.000",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M94.207,467.370 L85.211,467.076",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M94.826,454.754 L85.846,454.166",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M95.859,442.165 L86.902,441.283",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M103.251,430.400 L88.379,428.442",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M99.156,417.122 L90.276,415.656",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M101.417,404.695 L92.590,402.939",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M104.083,392.349 L95.319,390.305",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M118.744,383.202 L98.459,377.766",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M110.621,367.950 L102.009,365.338",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M114.485,355.924 L105.963,353.031",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M118.740,344.031 L110.317,340.861",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M128.926,334.580 L115.068,328.840",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M128.407,320.695 L120.209,316.981",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M133.807,309.277 L125.735,305.296",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M139.578,298.041 L131.641,293.798",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M156.106,293.000 L137.920,282.500",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M152.208,276.166 L144.565,271.413",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M159.053,265.550 L151.570,260.550",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M166.241,255.164 L158.926,249.921",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M178.526,248.671 L166.625,239.539",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M181.618,235.124 L174.661,229.415",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M189.790,225.493 L183.023,219.558",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M198.272,216.133 L191.704,209.981",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M215.542,215.542 L200.693,200.693",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M216.133,198.272 L209.981,191.704",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M225.493,189.790 L219.558,183.023",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M235.124,181.618 L229.415,174.661",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M248.671,178.526 L239.539,166.625",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M255.164,166.241 L249.921,158.926",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M265.550,159.053 L260.550,151.570",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M276.166,152.208 L271.413,144.565",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M293.000,156.106 L282.500,137.920",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M298.041,139.578 L293.798,131.641",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M309.277,133.807 L305.296,125.735",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M320.695,128.407 L316.981,120.209",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M334.580,128.926 L328.840,115.068",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M344.031,118.740 L340.861,110.317",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M355.924,114.485 L353.031,105.963",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M367.950,110.621 L365.338,102.009",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M383.202,118.744 L377.766,98.459",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M392.349,104.083 L390.305,95.319",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M404.695,101.417 L402.939,92.590",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M417.122,99.156 L415.656,90.276",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M430.400,103.251 L428.442,88.379",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M442.165,95.859 L441.283,86.902",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M454.754,94.826 L454.166,85.846",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M467.370,94.207 L467.076,85.211",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M480.000,106.000 L480.000,85.000",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M492.630,94.207 L492.924,85.211",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M505.246,94.826 L505.834,85.846",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M517.835,95.859 L518.717,86.902",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M529.600,103.251 L531.558,88.379",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M542.878,99.156 L544.344,90.276",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M555.305,101.417 L557.061,92.590",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M567.651,104.083 L569.695,95.319",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M576.798,118.744 L582.234,98.459",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M592.050,110.621 L594.662,102.009",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M604.076,114.485 L606.969,105.963",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M615.969,118.740 L619.139,110.317",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M625.420,128.926 L631.160,115.068",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M639.305,128.407 L643.019,120.209",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M650.723,133.807 L654.704,125.735",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M661.959,139.578 L666.202,131.641",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M667.000,156.106 L677.500,137.920",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M683.834,152.208 L688.587,144.565",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M694.450,159.053 L699.450,151.570",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M704.836,166.241 L710.079,158.926",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M711.329,178.526 L720.461,166.625",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M724.876,181.618 L730.585,174.661",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M734.507,189.790 L740.442,183.023",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M743.867,198.272 L750.019,191.704",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M744.458,215.542 L759.307,200.693",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M761.728,216.133 L768.296,209.981",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M770.210,225.493 L776.977,219.558",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M778.382,235.124 L785.339,229.415",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M781.474,248.671 L793.375,239.539",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M793.759,255.164 L801.074,249.921",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M800.947,265.550 L808.430,260.550",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M807.792,276.166 L815.435,271.413",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M803.894,293.000 L822.080,282.500",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M820.422,298.041 L828.359,293.798",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M826.193,309.277 L834.265,305.296",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M831.593,320.695 L839.791,316.981",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M831.074,334.580 L844.932,328.840",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M841.260,344.031 L849.683,340.861",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M845.515,355.924 L854.037,353.031",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M849.379,367.950 L857.991,365.338",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M841.256,383.202 L861.541,377.766",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M855.917,392.349 L864.681,390.305",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M858.583,404.695 L867.410,402.939",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M860.844,417.122 L869.724,415.656",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M856.749,430.400 L871.621,428.442",
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M864.141,442.165 L873.098,441.283",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M865.174,454.754 L874.154,454.166",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "path",
+          "d": "M865.793,467.370 L874.789,467.076",
+          "style": {
+            "stroke": "#9b7c73",
+            "strokeWidth": 1
+          }
+        },
+        {
+          "kind": "star",
+          "center": [885.689, 588.704],
+          "size": [14, 14],
+          "style": {
+            "fill": "#f5d197"
+          },
+          "sides": 4,
+          "innerRatio": 0.33,
+          "rotation": 0.2617993877991494
+        },
+        {
+          "kind": "ellipse",
+          "center": [890.581, 563.571],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [877.359, 612.916],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [776.985, 776.985],
+          "size": [14, 14],
+          "style": {
+            "fill": "#f5d197"
+          },
+          "sides": 4,
+          "innerRatio": 0.33,
+          "rotation": 0.7853981633974483
+        },
+        {
+          "kind": "ellipse",
+          "center": [793.788, 757.665],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [757.665, 793.788],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [588.704, 885.689],
+          "size": [14, 14],
+          "style": {
+            "fill": "#f5d197"
+          },
+          "sides": 4,
+          "innerRatio": 0.33,
+          "rotation": 1.3089969389957472
+        },
+        {
+          "kind": "ellipse",
+          "center": [612.916, 877.359],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [563.571, 890.581],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [371.296, 885.689],
+          "size": [14, 14],
+          "style": {
+            "fill": "#f5d197"
+          },
+          "sides": 4,
+          "innerRatio": 0.33,
+          "rotation": 1.832595714594046
+        },
+        {
+          "kind": "ellipse",
+          "center": [396.429, 890.581],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [347.084, 877.359],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [183.015, 776.985],
+          "size": [14, 14],
+          "style": {
+            "fill": "#f5d197"
+          },
+          "sides": 4,
+          "innerRatio": 0.33,
+          "rotation": 2.356194490192345
+        },
+        {
+          "kind": "ellipse",
+          "center": [202.335, 793.788],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [166.212, 757.665],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [74.311, 588.704],
+          "size": [14, 14],
+          "style": {
+            "fill": "#f5d197"
+          },
+          "sides": 4,
+          "innerRatio": 0.33,
+          "rotation": 2.8797932657906435
+        },
+        {
+          "kind": "ellipse",
+          "center": [82.641, 612.916],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [69.419, 563.571],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [74.311, 371.296],
+          "size": [14, 14],
+          "style": {
+            "fill": "#f5d197"
+          },
+          "sides": 4,
+          "innerRatio": 0.33,
+          "rotation": 3.4033920413889427
+        },
+        {
+          "kind": "ellipse",
+          "center": [69.419, 396.429],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [82.641, 347.084],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [183.015, 183.015],
+          "size": [14, 14],
+          "style": {
+            "fill": "#f5d197"
+          },
+          "sides": 4,
+          "innerRatio": 0.33,
+          "rotation": 3.926990816987241
+        },
+        {
+          "kind": "ellipse",
+          "center": [166.212, 202.335],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [202.335, 166.212],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [371.296, 74.311],
+          "size": [14, 14],
+          "style": {
+            "fill": "#f5d197"
+          },
+          "sides": 4,
+          "innerRatio": 0.33,
+          "rotation": 4.4505895925855405
+        },
+        {
+          "kind": "ellipse",
+          "center": [347.084, 82.641],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [396.429, 69.419],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [588.704, 74.311],
+          "size": [14, 14],
+          "style": {
+            "fill": "#f5d197"
+          },
+          "sides": 4,
+          "innerRatio": 0.33,
+          "rotation": 4.974188368183839
+        },
+        {
+          "kind": "ellipse",
+          "center": [563.571, 69.419],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [612.916, 82.641],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [776.985, 183.015],
+          "size": [14, 14],
+          "style": {
+            "fill": "#f5d197"
+          },
+          "sides": 4,
+          "innerRatio": 0.33,
+          "rotation": 5.497787143782138
+        },
+        {
+          "kind": "ellipse",
+          "center": [757.665, 166.212],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [793.788, 202.335],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [885.689, 371.296],
+          "size": [14, 14],
+          "style": {
+            "fill": "#f5d197"
+          },
+          "sides": 4,
+          "innerRatio": 0.33,
+          "rotation": 6.021385919380436
+        },
+        {
+          "kind": "ellipse",
+          "center": [877.359, 347.084],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [890.581, 396.429],
+          "size": [3, 3],
+          "style": {
+            "fill": "#c48150"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "name": "Inlaid rosette",
+      "children": [
+        {
+          "kind": "vector",
+          "name": "Blue petals",
+          "objects": [
+            {
+              "kind": "path",
+              "d": "M480.000,402.000 C359.272,330.706 418.241,203.821 480.000,126.000 C541.759,203.821 600.728,330.706 480.000,402.000 Z",
+              "style": {
+                "fill": "#243e56",
+                "stroke": "#c48150",
+                "strokeWidth": 2.1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M480.000,357.000 C418.096,264.724 451.448,195.429 480.000,131.000 C508.081,194.377 537.072,265.461 480.000,357.000 Z",
+              "style": {
+                "fill": "#3e707a",
+                "stroke": "#a68c70",
+                "strokeWidth": 1.05
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M519.000,412.450 C450.093,290.344 564.605,209.942 657.000,173.427 C671.574,271.701 659.201,411.072 519.000,412.450 Z",
+              "style": {
+                "fill": "#243e56",
+                "stroke": "#c48150",
+                "strokeWidth": 2.1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M541.500,373.479 C534.028,262.613 597.559,219.278 654.500,177.757 C647.130,246.684 636.695,322.740 541.500,373.479 Z",
+              "style": {
+                "fill": "#3e707a",
+                "stroke": "#a68c70",
+                "strokeWidth": 1.05
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M547.550,441.000 C548.928,300.799 688.299,288.426 786.573,303.000 C750.058,395.395 669.656,509.907 547.550,441.000 Z",
+              "style": {
+                "fill": "#243e56",
+                "stroke": "#c48150",
+                "strokeWidth": 2.1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M586.521,418.500 C635.483,318.752 712.170,312.987 782.243,305.500 C741.397,361.507 694.332,422.156 586.521,418.500 Z",
+              "style": {
+                "fill": "#3e707a",
+                "stroke": "#a68c70",
+                "strokeWidth": 1.05
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M558.000,480.000 C629.294,359.272 756.179,418.241 834.000,480.000 C756.179,541.759 629.294,600.728 558.000,480.000 Z",
+              "style": {
+                "fill": "#243e56",
+                "stroke": "#c48150",
+                "strokeWidth": 2.1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M603.000,480.000 C695.276,418.096 764.571,451.448 829.000,480.000 C765.623,508.081 694.539,537.072 603.000,480.000 Z",
+              "style": {
+                "fill": "#3e707a",
+                "stroke": "#a68c70",
+                "strokeWidth": 1.05
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M547.550,519.000 C669.656,450.093 750.058,564.605 786.573,657.000 C688.299,671.574 548.928,659.201 547.550,519.000 Z",
+              "style": {
+                "fill": "#243e56",
+                "stroke": "#c48150",
+                "strokeWidth": 2.1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M586.521,541.500 C697.387,534.028 740.722,597.559 782.243,654.500 C713.316,647.130 637.260,636.695 586.521,541.500 Z",
+              "style": {
+                "fill": "#3e707a",
+                "stroke": "#a68c70",
+                "strokeWidth": 1.05
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M519.000,547.550 C659.201,548.928 671.574,688.299 657.000,786.573 C564.605,750.058 450.093,669.656 519.000,547.550 Z",
+              "style": {
+                "fill": "#243e56",
+                "stroke": "#c48150",
+                "strokeWidth": 2.1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M541.500,586.521 C641.248,635.483 647.013,712.170 654.500,782.243 C598.493,741.397 537.844,694.332 541.500,586.521 Z",
+              "style": {
+                "fill": "#3e707a",
+                "stroke": "#a68c70",
+                "strokeWidth": 1.05
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M480.000,558.000 C600.728,629.294 541.759,756.179 480.000,834.000 C418.241,756.179 359.272,629.294 480.000,558.000 Z",
+              "style": {
+                "fill": "#243e56",
+                "stroke": "#c48150",
+                "strokeWidth": 2.1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M480.000,603.000 C541.904,695.276 508.552,764.571 480.000,829.000 C451.919,765.623 422.928,694.539 480.000,603.000 Z",
+              "style": {
+                "fill": "#3e707a",
+                "stroke": "#a68c70",
+                "strokeWidth": 1.05
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M441.000,547.550 C509.907,669.656 395.395,750.058 303.000,786.573 C288.426,688.299 300.799,548.928 441.000,547.550 Z",
+              "style": {
+                "fill": "#243e56",
+                "stroke": "#c48150",
+                "strokeWidth": 2.1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M418.500,586.521 C425.972,697.387 362.441,740.722 305.500,782.243 C312.870,713.316 323.305,637.260 418.500,586.521 Z",
+              "style": {
+                "fill": "#3e707a",
+                "stroke": "#a68c70",
+                "strokeWidth": 1.05
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M412.450,519.000 C411.072,659.201 271.701,671.574 173.427,657.000 C209.942,564.605 290.344,450.093 412.450,519.000 Z",
+              "style": {
+                "fill": "#243e56",
+                "stroke": "#c48150",
+                "strokeWidth": 2.1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M373.479,541.500 C324.517,641.248 247.830,647.013 177.757,654.500 C218.603,598.493 265.668,537.844 373.479,541.500 Z",
+              "style": {
+                "fill": "#3e707a",
+                "stroke": "#a68c70",
+                "strokeWidth": 1.05
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M402.000,480.000 C330.706,600.728 203.821,541.759 126.000,480.000 C203.821,418.241 330.706,359.272 402.000,480.000 Z",
+              "style": {
+                "fill": "#243e56",
+                "stroke": "#c48150",
+                "strokeWidth": 2.1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M357.000,480.000 C264.724,541.904 195.429,508.552 131.000,480.000 C194.377,451.919 265.461,422.928 357.000,480.000 Z",
+              "style": {
+                "fill": "#3e707a",
+                "stroke": "#a68c70",
+                "strokeWidth": 1.05
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M412.450,441.000 C290.344,509.907 209.942,395.395 173.427,303.000 C271.701,288.426 411.072,300.799 412.450,441.000 Z",
+              "style": {
+                "fill": "#243e56",
+                "stroke": "#c48150",
+                "strokeWidth": 2.1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M373.479,418.500 C262.613,425.972 219.278,362.441 177.757,305.500 C246.684,312.870 322.740,323.305 373.479,418.500 Z",
+              "style": {
+                "fill": "#3e707a",
+                "stroke": "#a68c70",
+                "strokeWidth": 1.05
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M441.000,412.450 C300.799,411.072 288.426,271.701 303.000,173.427 C395.395,209.942 509.907,290.344 441.000,412.450 Z",
+              "style": {
+                "fill": "#243e56",
+                "stroke": "#c48150",
+                "strokeWidth": 2.1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M418.500,373.479 C318.752,324.517 312.987,247.830 305.500,177.757 C361.507,218.603 422.156,265.668 418.500,373.479 Z",
+              "style": {
+                "fill": "#3e707a",
+                "stroke": "#a68c70",
+                "strokeWidth": 1.05
+              }
+            }
+          ]
+        },
+        {
+          "kind": "vector",
+          "name": "Indigo and copper enamel",
+          "objects": [
+            {
+              "kind": "path",
+              "d": "M480.000,337.000 Q429.617,264.820 480.000,145.000 Q471.392,234.151 480.000,337.000 Z",
+              "style": {
+                "fill": "#529491"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M480.000,327.000 Q494.751,234.443 480.000,149.000 Q521.263,224.308 480.000,327.000 Z",
+              "style": {
+                "fill": "#2c4e69"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M551.500,356.158 Q543.957,268.457 647.500,189.881 Q595.470,262.784 551.500,356.158 Z",
+              "style": {
+                "fill": "#529491"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M556.500,347.498 Q615.554,274.717 645.500,193.346 Q643.581,279.196 556.500,347.498 Z",
+              "style": {
+                "fill": "#2c4e69"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M603.842,408.500 Q641.160,328.777 770.119,312.500 Q688.608,349.620 603.842,408.500 Z",
+              "style": {
+                "fill": "#529491"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M612.502,403.500 Q700.034,369.996 766.654,314.500 Q722.067,387.889 612.502,403.500 Z",
+              "style": {
+                "fill": "#2c4e69"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M623.000,480.000 Q695.180,429.617 815.000,480.000 Q725.849,471.392 623.000,480.000 Z",
+              "style": {
+                "fill": "#529491"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M633.000,480.000 Q725.557,494.751 811.000,480.000 Q735.692,521.263 633.000,480.000 Z",
+              "style": {
+                "fill": "#2c4e69"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M603.842,551.500 Q691.543,543.957 770.119,647.500 Q697.216,595.470 603.842,551.500 Z",
+              "style": {
+                "fill": "#529491"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M612.502,556.500 Q685.283,615.554 766.654,645.500 Q680.804,643.581 612.502,556.500 Z",
+              "style": {
+                "fill": "#2c4e69"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M551.500,603.842 Q631.223,641.160 647.500,770.119 Q610.380,688.608 551.500,603.842 Z",
+              "style": {
+                "fill": "#529491"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M556.500,612.502 Q590.004,700.034 645.500,766.654 Q572.111,722.067 556.500,612.502 Z",
+              "style": {
+                "fill": "#2c4e69"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M480.000,623.000 Q530.383,695.180 480.000,815.000 Q488.608,725.849 480.000,623.000 Z",
+              "style": {
+                "fill": "#529491"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M480.000,633.000 Q465.249,725.557 480.000,811.000 Q438.737,735.692 480.000,633.000 Z",
+              "style": {
+                "fill": "#2c4e69"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M408.500,603.842 Q416.043,691.543 312.500,770.119 Q364.530,697.216 408.500,603.842 Z",
+              "style": {
+                "fill": "#529491"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M403.500,612.502 Q344.446,685.283 314.500,766.654 Q316.419,680.804 403.500,612.502 Z",
+              "style": {
+                "fill": "#2c4e69"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M356.158,551.500 Q318.840,631.223 189.881,647.500 Q271.392,610.380 356.158,551.500 Z",
+              "style": {
+                "fill": "#529491"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M347.498,556.500 Q259.966,590.004 193.346,645.500 Q237.933,572.111 347.498,556.500 Z",
+              "style": {
+                "fill": "#2c4e69"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M337.000,480.000 Q264.820,530.383 145.000,480.000 Q234.151,488.608 337.000,480.000 Z",
+              "style": {
+                "fill": "#529491"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M327.000,480.000 Q234.443,465.249 149.000,480.000 Q224.308,438.737 327.000,480.000 Z",
+              "style": {
+                "fill": "#2c4e69"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M356.158,408.500 Q268.457,416.043 189.881,312.500 Q262.784,364.530 356.158,408.500 Z",
+              "style": {
+                "fill": "#529491"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M347.498,403.500 Q274.717,344.446 193.346,314.500 Q279.196,316.419 347.498,403.500 Z",
+              "style": {
+                "fill": "#2c4e69"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M408.500,356.158 Q328.777,318.840 312.500,189.881 Q349.620,271.392 408.500,356.158 Z",
+              "style": {
+                "fill": "#529491"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M403.500,347.498 Q369.996,259.966 314.500,193.346 Q387.889,237.933 403.500,347.498 Z",
+              "style": {
+                "fill": "#2c4e69"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M507.694,376.646 Q436.922,285.719 558.940,185.393 Q614.448,333.286 507.694,376.646 Z",
+              "style": {
+                "fill": "#4b3047",
+                "stroke": "#c48150",
+                "strokeWidth": 1.7
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M516.235,344.770 Q484.926,273.059 553.505,205.677 Q578.246,300.076 516.235,344.770 Z",
+              "style": {
+                "fill": "#94494b",
+                "stroke": "#f5d197",
+                "strokeWidth": 1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M520.117,330.281 Q507.315,265.734 550.658,216.302 Q563.477,280.783 520.117,330.281 Z",
+              "style": {
+                "fill": "#c4775c"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M555.660,404.340 Q539.834,290.208 695.668,264.332 Q669.792,420.166 555.660,404.340 Z",
+              "style": {
+                "fill": "#4b3047",
+                "stroke": "#c48150",
+                "strokeWidth": 1.7
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M578.995,381.005 Q587.737,303.247 680.818,279.182 Q655.046,373.304 578.995,381.005 Z",
+              "style": {
+                "fill": "#94494b",
+                "stroke": "#f5d197",
+                "strokeWidth": 1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M589.602,370.398 Q610.789,308.098 673.040,286.960 Q651.902,349.211 589.602,370.398 Z",
+              "style": {
+                "fill": "#c4775c"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M583.354,452.306 Q626.714,345.552 774.607,401.060 Q674.281,523.078 583.354,452.306 Z",
+              "style": {
+                "fill": "#4b3047",
+                "stroke": "#c48150",
+                "strokeWidth": 1.7
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M615.230,443.765 Q661.679,380.795 754.323,406.495 Q684.942,475.122 615.230,443.765 Z",
+              "style": {
+                "fill": "#94494b",
+                "stroke": "#f5d197",
+                "strokeWidth": 1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M629.719,439.883 Q679.217,396.523 743.698,409.342 Q694.266,452.685 629.719,439.883 Z",
+              "style": {
+                "fill": "#c4775c"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M583.354,507.694 Q674.281,436.922 774.607,558.940 Q626.714,614.448 583.354,507.694 Z",
+              "style": {
+                "fill": "#4b3047",
+                "stroke": "#c48150",
+                "strokeWidth": 1.7
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M615.230,516.235 Q686.941,484.926 754.323,553.505 Q659.924,578.246 615.230,516.235 Z",
+              "style": {
+                "fill": "#94494b",
+                "stroke": "#f5d197",
+                "strokeWidth": 1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M629.719,520.117 Q694.266,507.315 743.698,550.658 Q679.217,563.477 629.719,520.117 Z",
+              "style": {
+                "fill": "#c4775c"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M555.660,555.660 Q669.792,539.834 695.668,695.668 Q539.834,669.792 555.660,555.660 Z",
+              "style": {
+                "fill": "#4b3047",
+                "stroke": "#c48150",
+                "strokeWidth": 1.7
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M578.995,578.995 Q656.753,587.737 680.818,680.818 Q586.696,655.046 578.995,578.995 Z",
+              "style": {
+                "fill": "#94494b",
+                "stroke": "#f5d197",
+                "strokeWidth": 1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M589.602,589.602 Q651.902,610.789 673.040,673.040 Q610.789,651.902 589.602,589.602 Z",
+              "style": {
+                "fill": "#c4775c"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M507.694,583.354 Q614.448,626.714 558.940,774.607 Q436.922,674.281 507.694,583.354 Z",
+              "style": {
+                "fill": "#4b3047",
+                "stroke": "#c48150",
+                "strokeWidth": 1.7
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M516.235,615.230 Q579.205,661.679 553.505,754.323 Q484.878,684.942 516.235,615.230 Z",
+              "style": {
+                "fill": "#94494b",
+                "stroke": "#f5d197",
+                "strokeWidth": 1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M520.117,629.719 Q563.477,679.217 550.658,743.698 Q507.315,694.266 520.117,629.719 Z",
+              "style": {
+                "fill": "#c4775c"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M452.306,583.354 Q523.078,674.281 401.060,774.607 Q345.552,626.714 452.306,583.354 Z",
+              "style": {
+                "fill": "#4b3047",
+                "stroke": "#c48150",
+                "strokeWidth": 1.7
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M443.765,615.230 Q475.074,686.941 406.495,754.323 Q381.754,659.924 443.765,615.230 Z",
+              "style": {
+                "fill": "#94494b",
+                "stroke": "#f5d197",
+                "strokeWidth": 1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M439.883,629.719 Q452.685,694.266 409.342,743.698 Q396.523,679.217 439.883,629.719 Z",
+              "style": {
+                "fill": "#c4775c"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M404.340,555.660 Q420.166,669.792 264.332,695.668 Q290.208,539.834 404.340,555.660 Z",
+              "style": {
+                "fill": "#4b3047",
+                "stroke": "#c48150",
+                "strokeWidth": 1.7
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M381.005,578.995 Q372.263,656.753 279.182,680.818 Q304.954,586.696 381.005,578.995 Z",
+              "style": {
+                "fill": "#94494b",
+                "stroke": "#f5d197",
+                "strokeWidth": 1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M370.398,589.602 Q349.211,651.902 286.960,673.040 Q308.098,610.789 370.398,589.602 Z",
+              "style": {
+                "fill": "#c4775c"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M376.646,507.694 Q333.286,614.448 185.393,558.940 Q285.719,436.922 376.646,507.694 Z",
+              "style": {
+                "fill": "#4b3047",
+                "stroke": "#c48150",
+                "strokeWidth": 1.7
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M344.770,516.235 Q298.321,579.205 205.677,553.505 Q275.058,484.878 344.770,516.235 Z",
+              "style": {
+                "fill": "#94494b",
+                "stroke": "#f5d197",
+                "strokeWidth": 1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M330.281,520.117 Q280.783,563.477 216.302,550.658 Q265.734,507.315 330.281,520.117 Z",
+              "style": {
+                "fill": "#c4775c"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M376.646,452.306 Q285.719,523.078 185.393,401.060 Q333.286,345.552 376.646,452.306 Z",
+              "style": {
+                "fill": "#4b3047",
+                "stroke": "#c48150",
+                "strokeWidth": 1.7
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M344.770,443.765 Q273.059,475.074 205.677,406.495 Q300.076,381.754 344.770,443.765 Z",
+              "style": {
+                "fill": "#94494b",
+                "stroke": "#f5d197",
+                "strokeWidth": 1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M330.281,439.883 Q265.734,452.685 216.302,409.342 Q280.783,396.523 330.281,439.883 Z",
+              "style": {
+                "fill": "#c4775c"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M404.340,404.340 Q290.208,420.166 264.332,264.332 Q420.166,290.208 404.340,404.340 Z",
+              "style": {
+                "fill": "#4b3047",
+                "stroke": "#c48150",
+                "strokeWidth": 1.7
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M381.005,381.005 Q303.247,372.263 279.182,279.182 Q373.304,304.954 381.005,381.005 Z",
+              "style": {
+                "fill": "#94494b",
+                "stroke": "#f5d197",
+                "strokeWidth": 1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M370.398,370.398 Q308.098,349.211 286.960,286.960 Q349.211,308.098 370.398,370.398 Z",
+              "style": {
+                "fill": "#c4775c"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M452.306,376.646 Q345.552,333.286 401.060,185.393 Q523.078,285.719 452.306,376.646 Z",
+              "style": {
+                "fill": "#4b3047",
+                "stroke": "#c48150",
+                "strokeWidth": 1.7
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M443.765,344.770 Q380.795,298.321 406.495,205.677 Q475.122,275.058 443.765,344.770 Z",
+              "style": {
+                "fill": "#94494b",
+                "stroke": "#f5d197",
+                "strokeWidth": 1
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M439.883,330.281 Q396.523,280.783 409.342,216.302 Q452.685,265.734 439.883,330.281 Z",
+              "style": {
+                "fill": "#c4775c"
+              }
+            }
+          ]
+        },
+        {
+          "kind": "vector",
+          "name": "Polished edges",
+          "objects": [
+            {
+              "kind": "path",
+              "d": "M480.000,352.000 L480.000,136.000",
+              "style": {
+                "stroke": "#d6ae777d",
+                "strokeWidth": 1.1
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [480.0, 140.0],
+              "size": [5, 5],
+              "style": {
+                "fill": "#f5d197"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M544.000,369.149 L652.000,182.087",
+              "style": {
+                "stroke": "#d6ae777d",
+                "strokeWidth": 1.1
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [650.0, 185.551],
+              "size": [5, 5],
+              "style": {
+                "fill": "#f5d197"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M590.851,416.000 L777.913,308.000",
+              "style": {
+                "stroke": "#d6ae777d",
+                "strokeWidth": 1.1
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [774.449, 310.0],
+              "size": [5, 5],
+              "style": {
+                "fill": "#f5d197"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M608.000,480.000 L824.000,480.000",
+              "style": {
+                "stroke": "#d6ae777d",
+                "strokeWidth": 1.1
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [820.0, 480.0],
+              "size": [5, 5],
+              "style": {
+                "fill": "#f5d197"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M590.851,544.000 L777.913,652.000",
+              "style": {
+                "stroke": "#d6ae777d",
+                "strokeWidth": 1.1
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [774.449, 650.0],
+              "size": [5, 5],
+              "style": {
+                "fill": "#f5d197"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M544.000,590.851 L652.000,777.913",
+              "style": {
+                "stroke": "#d6ae777d",
+                "strokeWidth": 1.1
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [650.0, 774.449],
+              "size": [5, 5],
+              "style": {
+                "fill": "#f5d197"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M480.000,608.000 L480.000,824.000",
+              "style": {
+                "stroke": "#d6ae777d",
+                "strokeWidth": 1.1
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [480.0, 820.0],
+              "size": [5, 5],
+              "style": {
+                "fill": "#f5d197"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M416.000,590.851 L308.000,777.913",
+              "style": {
+                "stroke": "#d6ae777d",
+                "strokeWidth": 1.1
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [310.0, 774.449],
+              "size": [5, 5],
+              "style": {
+                "fill": "#f5d197"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M369.149,544.000 L182.087,652.000",
+              "style": {
+                "stroke": "#d6ae777d",
+                "strokeWidth": 1.1
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [185.551, 650.0],
+              "size": [5, 5],
+              "style": {
+                "fill": "#f5d197"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M352.000,480.000 L136.000,480.000",
+              "style": {
+                "stroke": "#d6ae777d",
+                "strokeWidth": 1.1
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [140.0, 480.0],
+              "size": [5, 5],
+              "style": {
+                "fill": "#f5d197"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M369.149,416.000 L182.087,308.000",
+              "style": {
+                "stroke": "#d6ae777d",
+                "strokeWidth": 1.1
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [185.551, 310.0],
+              "size": [5, 5],
+              "style": {
+                "fill": "#f5d197"
+              }
+            },
+            {
+              "kind": "path",
+              "d": "M416.000,369.149 L308.000,182.087",
+              "style": {
+                "stroke": "#d6ae777d",
+                "strokeWidth": 1.1
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [310.0, 185.551],
+              "size": [5, 5],
+              "style": {
+                "fill": "#f5d197"
+              }
+            },
+            {
+              "kind": "star",
+              "center": [543.669, 242.382],
+              "size": [25, 25],
+              "style": {
+                "fill": "#f5d197"
+              },
+              "rotation": -1.3089969389957472,
+              "sides": 4,
+              "innerRatio": 0.31
+            },
+            {
+              "kind": "ellipse",
+              "center": [531.505, 287.781],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [527.105, 304.201],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [520.893, 327.384],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "star",
+              "center": [653.948, 306.052],
+              "size": [25, 25],
+              "style": {
+                "fill": "#f5d197"
+              },
+              "rotation": -0.7853981633974483,
+              "sides": 4,
+              "innerRatio": 0.31
+            },
+            {
+              "kind": "ellipse",
+              "center": [620.714, 339.286],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [608.693, 351.307],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [591.723, 368.277],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "star",
+              "center": [717.618, 416.331],
+              "size": [25, 25],
+              "style": {
+                "fill": "#f5d197"
+              },
+              "rotation": -0.26179938779914935,
+              "sides": 4,
+              "innerRatio": 0.31
+            },
+            {
+              "kind": "ellipse",
+              "center": [672.219, 428.495],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [655.799, 432.895],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [632.616, 439.107],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "star",
+              "center": [717.618, 543.669],
+              "size": [25, 25],
+              "style": {
+                "fill": "#f5d197"
+              },
+              "rotation": 0.26179938779914935,
+              "sides": 4,
+              "innerRatio": 0.31
+            },
+            {
+              "kind": "ellipse",
+              "center": [672.219, 531.505],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [655.799, 527.105],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [632.616, 520.893],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "star",
+              "center": [653.948, 653.948],
+              "size": [25, 25],
+              "style": {
+                "fill": "#f5d197"
+              },
+              "rotation": 0.7853981633974483,
+              "sides": 4,
+              "innerRatio": 0.31
+            },
+            {
+              "kind": "ellipse",
+              "center": [620.714, 620.714],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [608.693, 608.693],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [591.723, 591.723],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "star",
+              "center": [543.669, 717.618],
+              "size": [25, 25],
+              "style": {
+                "fill": "#f5d197"
+              },
+              "rotation": 1.308996938995747,
+              "sides": 4,
+              "innerRatio": 0.31
+            },
+            {
+              "kind": "ellipse",
+              "center": [531.505, 672.219],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [527.105, 655.799],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [520.893, 632.616],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "star",
+              "center": [416.331, 717.618],
+              "size": [25, 25],
+              "style": {
+                "fill": "#f5d197"
+              },
+              "rotation": 1.8325957145940461,
+              "sides": 4,
+              "innerRatio": 0.31
+            },
+            {
+              "kind": "ellipse",
+              "center": [428.495, 672.219],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [432.895, 655.799],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [439.107, 632.616],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "star",
+              "center": [306.052, 653.948],
+              "size": [25, 25],
+              "style": {
+                "fill": "#f5d197"
+              },
+              "rotation": 2.3561944901923444,
+              "sides": 4,
+              "innerRatio": 0.31
+            },
+            {
+              "kind": "ellipse",
+              "center": [339.286, 620.714],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [351.307, 608.693],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [368.277, 591.723],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "star",
+              "center": [242.382, 543.669],
+              "size": [25, 25],
+              "style": {
+                "fill": "#f5d197"
+              },
+              "rotation": 2.879793265790644,
+              "sides": 4,
+              "innerRatio": 0.31
+            },
+            {
+              "kind": "ellipse",
+              "center": [287.781, 531.505],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [304.201, 527.105],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [327.384, 520.893],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "star",
+              "center": [242.382, 416.331],
+              "size": [25, 25],
+              "style": {
+                "fill": "#f5d197"
+              },
+              "rotation": 3.4033920413889422,
+              "sides": 4,
+              "innerRatio": 0.31
+            },
+            {
+              "kind": "ellipse",
+              "center": [287.781, 428.495],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [304.201, 432.895],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [327.384, 439.107],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "star",
+              "center": [306.052, 306.052],
+              "size": [25, 25],
+              "style": {
+                "fill": "#f5d197"
+              },
+              "rotation": 3.9269908169872414,
+              "sides": 4,
+              "innerRatio": 0.31
+            },
+            {
+              "kind": "ellipse",
+              "center": [339.286, 339.286],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [351.307, 351.307],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [368.277, 368.277],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "star",
+              "center": [416.331, 242.382],
+              "size": [25, 25],
+              "style": {
+                "fill": "#f5d197"
+              },
+              "rotation": 4.45058959258554,
+              "sides": 4,
+              "innerRatio": 0.31
+            },
+            {
+              "kind": "ellipse",
+              "center": [428.495, 287.781],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [432.895, 304.201],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [439.107, 327.384],
+              "size": [3, 3],
+              "style": {
+                "fill": "#ffdd9e"
+              }
+            }
+          ],
+          "blendMode": "Screen",
+          "opacity": 0.8
+        },
+        {
+          "kind": "vector",
+          "name": "Compass rose",
+          "objects": [
+            {
+              "kind": "ellipse",
+              "center": [480, 480],
+              "size": [223, 223],
+              "style": {
+                "fill": "#1b3345",
+                "stroke": "#c48150",
+                "strokeWidth": 3
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [480, 480],
+              "size": [203, 203],
+              "style": {
+                "stroke": "#875341",
+                "strokeWidth": 1.5
+              }
+            },
+            {
+              "kind": "star",
+              "center": [480, 480],
+              "size": [185, 185],
+              "style": {
+                "fill": "#a95e52",
+                "stroke": "#f5d197",
+                "strokeWidth": 1.6
+              },
+              "sides": 12,
+              "innerRatio": 0.83
+            },
+            {
+              "kind": "ellipse",
+              "center": [480, 480],
+              "size": [143, 143],
+              "style": {
+                "fill": "#321f38",
+                "stroke": "#c48150",
+                "strokeWidth": 3
+              }
+            },
+            {
+              "kind": "star",
+              "center": [480, 480],
+              "size": [127, 127],
+              "style": {
+                "fill": "#bf7f59",
+                "stroke": "#f5d197",
+                "strokeWidth": 1.6
+              },
+              "sides": 8,
+              "innerRatio": 0.4
+            },
+            {
+              "kind": "star",
+              "center": [480, 480],
+              "size": [113, 113],
+              "style": {
+                "fill": "#f3b986"
+              },
+              "sides": 4,
+              "innerRatio": 0.18
+            },
+            {
+              "kind": "ellipse",
+              "center": [480, 480],
+              "size": [28, 28],
+              "style": {
+                "fill": "#265f69",
+                "stroke": "#f2c499",
+                "strokeWidth": 2
+              }
+            },
+            {
+              "kind": "ellipse",
+              "center": [480, 480],
+              "size": [12, 12],
+              "style": {
+                "fill": "#fff0c4"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "raster",
+      "name": "Print grain",
+      "png": "print-grain.png",
+      "opacity": 0.44
+    },
+    {
+      "kind": "vector",
+      "name": "Corner stars",
+      "objects": [
+        {
+          "kind": "star",
+          "center": [109, 109],
+          "size": [61, 61],
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 1.5
+          },
+          "sides": 4,
+          "innerRatio": 0.24
+        },
+        {
+          "kind": "ellipse",
+          "center": [109, 109],
+          "size": [15, 15],
+          "style": {
+            "stroke": "#f5d197",
+            "strokeWidth": 1.4
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [109, 109],
+          "size": [4, 4],
+          "style": {
+            "fill": "#f5d197"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [851, 109],
+          "size": [61, 61],
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 1.5
+          },
+          "sides": 4,
+          "innerRatio": 0.24
+        },
+        {
+          "kind": "ellipse",
+          "center": [851, 109],
+          "size": [15, 15],
+          "style": {
+            "stroke": "#f5d197",
+            "strokeWidth": 1.4
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [851, 109],
+          "size": [4, 4],
+          "style": {
+            "fill": "#f5d197"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [851, 851],
+          "size": [61, 61],
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 1.5
+          },
+          "sides": 4,
+          "innerRatio": 0.24
+        },
+        {
+          "kind": "ellipse",
+          "center": [851, 851],
+          "size": [15, 15],
+          "style": {
+            "stroke": "#f5d197",
+            "strokeWidth": 1.4
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [851, 851],
+          "size": [4, 4],
+          "style": {
+            "fill": "#f5d197"
+          }
+        },
+        {
+          "kind": "star",
+          "center": [109, 851],
+          "size": [61, 61],
+          "style": {
+            "stroke": "#c48150",
+            "strokeWidth": 1.5
+          },
+          "sides": 4,
+          "innerRatio": 0.24
+        },
+        {
+          "kind": "ellipse",
+          "center": [109, 851],
+          "size": [15, 15],
+          "style": {
+            "stroke": "#f5d197",
+            "strokeWidth": 1.4
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [109, 851],
+          "size": [4, 4],
+          "style": {
+            "fill": "#f5d197"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [602.094, 863.977],
+          "size": [1.603, 1.603],
+          "style": {
+            "fill": "#ba7d555e"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [398.644, 861.313],
+          "size": [3.514, 3.514],
+          "style": {
+            "fill": "#ba7d555e"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [881.389, 741.349],
+          "size": [2.548, 2.548],
+          "style": {
+            "fill": "#789f9e64"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [79.803, 796.578],
+          "size": [2.276, 2.276],
+          "style": {
+            "fill": "#789f9e64"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [634.661, 115.044],
+          "size": [2.004, 2.004],
+          "style": {
+            "fill": "#f4c28c5c"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [226.291, 827.345],
+          "size": [3.025, 3.025],
+          "style": {
+            "fill": "#ba7d555e"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [845.89, 125.491],
+          "size": [3.303, 3.303],
+          "style": {
+            "fill": "#ba7d555e"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [871.755, 808.366],
+          "size": [1.821, 1.821],
+          "style": {
+            "fill": "#789f9e64"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [82.42, 544.815],
+          "size": [1.81, 1.81],
+          "style": {
+            "fill": "#f4c28c5c"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [101.643, 818.554],
+          "size": [3.965, 3.965],
+          "style": {
+            "fill": "#f4c28c5c"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [138.974, 847.616],
+          "size": [3.876, 3.876],
+          "style": {
+            "fill": "#f4c28c5c"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [224.727, 905.615],
+          "size": [2.931, 2.931],
+          "style": {
+            "fill": "#f4c28c5c"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [87.827, 541.169],
+          "size": [3.429, 3.429],
+          "style": {
+            "fill": "#ba7d555e"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [755.315, 125.461],
+          "size": [3.352, 3.352],
+          "style": {
+            "fill": "#f4c28c5c"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [899.888, 696.139],
+          "size": [2.643, 2.643],
+          "style": {
+            "fill": "#ba7d555e"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [121.246, 154.787],
+          "size": [3.507, 3.507],
+          "style": {
+            "fill": "#f4c28c5c"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [728.62, 159.929],
+          "size": [3.841, 3.841],
+          "style": {
+            "fill": "#f4c28c5c"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [701.891, 827.573],
+          "size": [2.447, 2.447],
+          "style": {
+            "fill": "#f4c28c5c"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [81.381, 650.886],
+          "size": [1.773, 1.773],
+          "style": {
+            "fill": "#ba7d555e"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [884.548, 726.857],
+          "size": [2.876, 2.876],
+          "style": {
+            "fill": "#f4c28c5c"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [189.913, 150.024],
+          "size": [2.267, 2.267],
+          "style": {
+            "fill": "#ba7d555e"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [90.294, 643.289],
+          "size": [2.002, 2.002],
+          "style": {
+            "fill": "#ba7d555e"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [803.407, 159.997],
+          "size": [2.532, 2.532],
+          "style": {
+            "fill": "#ba7d555e"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [868.562, 900.358],
+          "size": [1.517, 1.517],
+          "style": {
+            "fill": "#ba7d555e"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [190.045, 120.445],
+          "size": [3.155, 3.155],
+          "style": {
+            "fill": "#789f9e64"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [859.038, 352.127],
+          "size": [3.482, 3.482],
+          "style": {
+            "fill": "#f4c28c5c"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [177.8, 196.321],
+          "size": [1.578, 1.578],
+          "style": {
+            "fill": "#789f9e64"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [901.842, 744.189],
+          "size": [3.547, 3.547],
+          "style": {
+            "fill": "#f4c28c5c"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [127.825, 281.054],
+          "size": [2.049, 2.049],
+          "style": {
+            "fill": "#ba7d555e"
+          }
+        },
+        {
+          "kind": "ellipse",
+          "center": [825.593, 204.832],
+          "size": [2.687, 2.687],
+          "style": {
+            "fill": "#789f9e64"
+          }
+        }
+      ]
+    }
+  ]
+}

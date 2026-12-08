@@ -1,0 +1,216 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CrowDraw scene",
+  "type": "object",
+  "required": ["layers"],
+  "properties": {
+    "canvas": {"$ref": "#/$defs/canvas"},
+    "layers": {"$ref": "#/$defs/layerList"}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "name": {"type": "string", "pattern": "\\S"},
+    "unit": {"type": "number", "minimum": 0, "maximum": 1},
+    "pixel": {"type": "number", "minimum": -1000000, "maximum": 1000000},
+    "length": {"type": "number", "minimum": 0.00001, "maximum": 1000000},
+    "nonnegative": {"type": "number", "minimum": 0, "maximum": 1000000},
+    "point": {
+      "type": "array", "minItems": 2, "items": false,
+      "prefixItems": [{"$ref": "#/$defs/pixel"}, {"$ref": "#/$defs/pixel"}]
+    },
+    "size": {
+      "type": "array", "minItems": 2, "items": false,
+      "prefixItems": [{"$ref": "#/$defs/length"}, {"$ref": "#/$defs/length"}]
+    },
+    "color": {
+      "oneOf": [
+        {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?$"},
+        {
+          "type": "object", "required": ["r", "g", "b"], "additionalProperties": false,
+          "properties": {
+            "r": {"$ref": "#/$defs/unit"}, "g": {"$ref": "#/$defs/unit"},
+            "b": {"$ref": "#/$defs/unit"}, "a": {"$ref": "#/$defs/unit", "default": 1}
+          }
+        }
+      ]
+    },
+    "canvas": {
+      "type": "object",
+      "properties": {
+        "width": {"type": "integer", "minimum": 1, "maximum": 16384, "default": 2048},
+        "height": {"type": "integer", "minimum": 1, "maximum": 16384, "default": 2048},
+        "dpi": {"type": "number", "minimum": 0.01, "maximum": 100000, "default": 264},
+        "name": {"$ref": "#/$defs/name", "default": "Untitled Artwork"},
+        "background": {"$ref": "#/$defs/color", "default": "#ffffff"},
+        "backgroundHidden": {"type": "boolean", "default": false}
+      },
+      "additionalProperties": false
+    },
+    "shapeGeometry": {
+      "type": "object", "required": ["kind", "center", "size"],
+      "properties": {
+        "kind": {"enum": ["rectangle", "ellipse", "polygon", "star"]},
+        "center": {"$ref": "#/$defs/point"},
+        "size": {"$ref": "#/$defs/size"},
+        "rotation": {"$ref": "#/$defs/pixel", "default": 0},
+        "cornerRadius": {"$ref": "#/$defs/nonnegative", "default": 0}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"kind": {"enum": ["polygon", "star"]}}},
+          "then": {"properties": {"sides": {"type": "integer", "minimum": 3, "maximum": 128, "default": 5}}}
+        },
+        {
+          "if": {"properties": {"kind": {"const": "star"}}},
+          "then": {"properties": {"innerRatio": {"type": "number", "minimum": 0.05, "maximum": 1, "default": 0.5}}}
+        }
+      ]
+    },
+    "shape": {"$ref": "#/$defs/shapeGeometry", "unevaluatedProperties": false},
+    "style": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "fill": {"$ref": "#/$defs/color"},
+        "stroke": {"$ref": "#/$defs/color"},
+        "strokeWidth": {"$ref": "#/$defs/nonnegative"},
+        "lineCap": {"enum": ["butt", "round", "square"], "default": "round"},
+        "lineJoin": {"enum": ["miter", "round", "bevel"], "default": "round"},
+        "evenOdd": {"type": "boolean", "default": false}
+      },
+      "anyOf": [
+        {"required": ["fill"]},
+        {"required": ["stroke"], "properties": {"strokeWidth": {"exclusiveMinimum": 0}}}
+      ]
+    },
+    "anchor": {
+      "type": "object", "required": ["p"], "additionalProperties": false,
+      "properties": {
+        "p": {"$ref": "#/$defs/point"},
+        "handleIn": {"$ref": "#/$defs/point"},
+        "handleOut": {"$ref": "#/$defs/point"}
+      }
+    },
+    "subpath": {
+      "type": "object", "required": ["anchors"], "additionalProperties": false,
+      "properties": {
+        "anchors": {"type": "array", "minItems": 1, "maxItems": 10000, "items": {"$ref": "#/$defs/anchor"}},
+        "closed": {"type": "boolean", "default": false}
+      }
+    },
+    "strokePoint": {
+      "type": "array", "minItems": 3, "items": false,
+      "prefixItems": [
+        {"$ref": "#/$defs/pixel"}, {"$ref": "#/$defs/pixel"},
+        {"type": "number", "minimum": 0.1, "maximum": 1000000}
+      ]
+    },
+    "vectorObject": {
+      "type": "object", "required": ["kind", "style"],
+      "properties": {"style": {"$ref": "#/$defs/style"}},
+      "oneOf": [
+        {"$ref": "#/$defs/shapeGeometry"},
+        {
+          "properties": {
+            "kind": {"const": "path"},
+            "d": {"$ref": "#/$defs/name", "maxLength": 1000000},
+            "subpaths": {"type": "array", "minItems": 1, "maxItems": 10000, "items": {"$ref": "#/$defs/subpath"}}
+          },
+          "oneOf": [{"required": ["d"]}, {"required": ["subpaths"]}]
+        },
+        {
+          "required": ["points"],
+          "properties": {
+            "kind": {"const": "stroke"},
+            "points": {"type": "array", "minItems": 1, "maxItems": 4096, "items": {"$ref": "#/$defs/strokePoint"}},
+            "closed": {"type": "boolean", "default": false},
+            "nib": {
+              "type": "object", "additionalProperties": false,
+              "properties": {
+                "angle": {"$ref": "#/$defs/pixel", "default": 0},
+                "flatness": {"type": "number", "minimum": 0, "maximum": 0.95, "default": 0}
+              }
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "gradientStop": {
+      "type": "array", "minItems": 2, "items": false,
+      "prefixItems": [{"$ref": "#/$defs/unit"}, {"$ref": "#/$defs/color"}]
+    },
+    "gradient": {
+      "type": "object", "required": ["type", "stops"],
+      "properties": {
+        "stops": {"type": "array", "minItems": 2, "maxItems": 256, "items": {"$ref": "#/$defs/gradientStop"}},
+        "shape": {"$ref": "#/$defs/shape"}
+      },
+      "oneOf": [
+        {
+          "required": ["from", "to"],
+          "properties": {
+            "type": {"const": "linear"}, "from": {"$ref": "#/$defs/point"}, "to": {"$ref": "#/$defs/point"}
+          }
+        },
+        {
+          "required": ["center", "radius"],
+          "properties": {
+            "type": {"const": "radial"}, "center": {"$ref": "#/$defs/point"}, "radius": {"$ref": "#/$defs/length"}
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "blendMode": {
+      "type": "string", "default": "Normal",
+      "description": "Case-insensitive. Color and Colour are interchangeable.",
+      "pattern": "^\\s*(?:[Nn][Oo][Rr][Mm][Aa][Ll]|[Mm][Uu][Ll][Tt][Ii][Pp][Ll][Yy]|[Dd][Aa][Rr][Kk][Ee][Nn]|[Cc][Oo][Ll][Oo][Uu]?[Rr]\\s+[Bb][Uu][Rr][Nn]|[Ll][Ii][Nn][Ee][Aa][Rr]\\s+[Bb][Uu][Rr][Nn]|[Dd][Aa][Rr][Kk][Ee][Rr]\\s+[Cc][Oo][Ll][Oo][Uu]?[Rr]|[Ll][Ii][Gg][Hh][Tt][Ee][Nn]|[Ss][Cc][Rr][Ee][Ee][Nn]|[Cc][Oo][Ll][Oo][Uu]?[Rr]\\s+[Dd][Oo][Dd][Gg][Ee]|[Aa][Dd][Dd]|[Ll][Ii][Gg][Hh][Tt][Ee][Rr]\\s+[Cc][Oo][Ll][Oo][Uu]?[Rr]|[Oo][Vv][Ee][Rr][Ll][Aa][Yy]|[Ss][Oo][Ff][Tt]\\s+[Ll][Ii][Gg][Hh][Tt]|[Hh][Aa][Rr][Dd]\\s+[Ll][Ii][Gg][Hh][Tt]|[Vv][Ii][Vv][Ii][Dd]\\s+[Ll][Ii][Gg][Hh][Tt]|[Ll][Ii][Nn][Ee][Aa][Rr]\\s+[Ll][Ii][Gg][Hh][Tt]|[Pp][Ii][Nn]\\s+[Ll][Ii][Gg][Hh][Tt]|[Hh][Aa][Rr][Dd]\\s+[Mm][Ii][Xx]|[Dd][Ii][Ff][Ff][Ee][Rr][Ee][Nn][Cc][Ee]|[Ee][Xx][Cc][Ll][Uu][Ss][Ii][Oo][Nn]|[Ss][Uu][Bb][Tt][Rr][Aa][Cc][Tt]|[Dd][Ii][Vv][Ii][Dd][Ee]|[Hh][Uu][Ee]|[Ss][Aa][Tt][Uu][Rr][Aa][Tt][Ii][Oo][Nn]|[Cc][Oo][Ll][Oo][Uu]?[Rr]|[Ll][Uu][Mm][Ii][Nn][Oo][Ss][Ii][Tt][Yy])\\s*$",
+      "examples": [
+        "Normal", "Multiply", "Darken", "Colour Burn", "Linear Burn", "Darker Colour", "Lighten",
+        "Screen", "Colour Dodge", "Add", "Lighter Colour", "Overlay", "Soft Light", "Hard Light",
+        "Vivid Light", "Linear Light", "Pin Light", "Hard Mix", "Difference", "Exclusion",
+        "Subtract", "Divide", "Hue", "Saturation", "Colour", "Luminosity"
+      ]
+    },
+    "layerList": {"type": "array", "maxItems": 10000, "items": {"$ref": "#/$defs/layer"}},
+    "layer": {
+      "type": "object", "required": ["kind"],
+      "properties": {
+        "name": {"$ref": "#/$defs/name"},
+        "opacity": {"$ref": "#/$defs/unit", "default": 1},
+        "blendMode": {"$ref": "#/$defs/blendMode"},
+        "visible": {"type": "boolean", "default": true},
+        "clip": {"type": "boolean", "default": false}
+      },
+      "oneOf": [
+        {
+          "required": ["children"],
+          "properties": {"kind": {"const": "group"}, "children": {"$ref": "#/$defs/layerList"}}
+        },
+        {
+          "required": ["objects"],
+          "properties": {
+            "kind": {"const": "vector"},
+            "objects": {"type": "array", "maxItems": 10000, "items": {"$ref": "#/$defs/vectorObject"}}
+          }
+        },
+        {
+          "required": ["gradient"],
+          "properties": {"kind": {"const": "raster"}, "gradient": {"$ref": "#/$defs/gradient"}}
+        },
+        {
+          "properties": {
+            "kind": {"const": "raster"},
+            "png": {"$ref": "#/$defs/name"},
+            "pngBase64": {"$ref": "#/$defs/name"},
+            "x": {"$ref": "#/$defs/pixel", "default": 0},
+            "y": {"$ref": "#/$defs/pixel", "default": 0},
+            "scale": {"type": "number", "minimum": 0.00001, "maximum": 16384, "default": 1}
+          },
+          "oneOf": [{"required": ["png"]}, {"required": ["pngBase64"]}]
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  }
+}

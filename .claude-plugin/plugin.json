@@ -1,0 +1,8 @@
+{
+  "name": "crowdraw",
+  "version": "1.0.0",
+  "description": "Create editable .crowdraw artwork for CrowDraw on iPad and iPhone.",
+  "author": {"name": "Crow Tech Pte. Ltd."},
+  "license": "MIT",
+  "skills": "./skill/"
+}

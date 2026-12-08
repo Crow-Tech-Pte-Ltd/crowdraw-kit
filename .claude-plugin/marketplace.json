@@ -1,0 +1,12 @@
+{
+  "name": "crowdraw-kit",
+  "description": "Tools for making editable CrowDraw artwork.",
+  "owner": {"name": "Crow Tech Pte. Ltd."},
+  "plugins": [
+    {
+      "name": "crowdraw",
+      "source": "./",
+      "description": "Generate layered CrowDraw artwork with an offline Python writer."
+    }
+  ]
+}
